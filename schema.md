@@ -15,12 +15,9 @@
 
 | column name 	| data type| details    |
 | ------------- |:-------------:| -----:|
-| id     	    | integer| not null, primary key |
-| username      | string | not null, indexed, unique|
-| email 	| string | not null, indexed, unique|
+| id     	 | integer| not null, primary key |
 | tasks_id       |string|not null|
-| contact       |string|not null|
-| session_token	 |string|not null, indexed, unique|
+| contact        |string|not null|
 | created_at	 |datetime|not nul|
 | updated_at	 |datetime|not null|
 
