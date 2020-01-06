@@ -13,3 +13,13 @@
 | updated_at	 |datetime|not null|
 
 ## tasks
+| column name 	| data type| details    |
+| ------------- |:-------------:| -----:|
+| id     	    | integer| not null, primary key |
+| tasker_id      | integer | not null, indexed, unique|
+| category_id 	    | integer | not null, indexed, unique|
+| location 	    | string |not null|
+| when           |date|not null|
+| what           |string|not null|
+| created_at	 |datetime|not nul|
+| updated_at	 |datetime|not null|
