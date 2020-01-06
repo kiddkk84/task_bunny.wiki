@@ -33,8 +33,9 @@
 | ------------- |:-------------:| -----:|
 | id     	    | integer| not null, primary key |
 | tasker_id      | integer | not null, indexed, unique|
-| category_id 	    | integer | not null, indexed, unique|
-| location 	    | string |not null|
+| user_id        | integer | not null, indexed, unique|
+| category_id 	 | integer | not null, indexed, unique|
+| location 	 | string |not null|
 | when           |date|not null|
 | what           |string|not null|
 | cost           |integer|not null|
