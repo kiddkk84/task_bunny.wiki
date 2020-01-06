@@ -12,14 +12,12 @@
 | created_at	 |datetime|not nul|
 | updated_at	 |datetime|not null|
 
+
 ## category
 | column name 	| data type| details    |
 | ------------- |:-------------:| -----:|
 | id     	    | integer| not null, primary key |
 | category 	    | string |not null,unique|
-
-| created_at	 |datetime|not nul|
-| updated_at	 |datetime|not null|
 
 
 ## tasks
@@ -31,5 +29,6 @@
 | location 	    | string |not null|
 | when           |date|not null|
 | what           |string|not null|
+| cost           |integer|not null|
 | created_at	 |datetime|not nul|
 | updated_at	 |datetime|not null|
