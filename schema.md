@@ -12,6 +12,16 @@
 | created_at	 |datetime|not nul|
 | updated_at	 |datetime|not null|
 
+## category
+| column name 	| data type| details    |
+| ------------- |:-------------:| -----:|
+| id     	    | integer| not null, primary key |
+| category 	    | string |not null,unique|
+
+| created_at	 |datetime|not nul|
+| updated_at	 |datetime|not null|
+
+
 ## tasks
 | column name 	| data type| details    |
 | ------------- |:-------------:| -----:|
