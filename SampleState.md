@@ -34,5 +34,5 @@
        login: ["Incorrect Credentials: wrong username/password"],
        taskForm: ["cannot be blank"],
       },
-  session: { currentUserId: 1 }
+      session: { currentUserId: 1 }
     }
