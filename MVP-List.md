@@ -1,4 +1,4 @@
-TaskBunny, a TaskRabbit clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+TaskBunny, a TaskRabbit clone, allowing consumers to find immediate help with everyday tasks, including cleaning, moving, delivery and handyman work.
 
 ### 1. Hosting on Heroku (one day we do it together)
 
